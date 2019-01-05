@@ -9,6 +9,7 @@ GIT을 사용하면서 CONFLICT으로 인해 한참을 고생하곤 했다. 자�
 [프로깃](https://git-scm.com/book/ko/v2)
 
 [정리잘되어있는 블로그](https://tech.10000lab.xyz/git/git-rebase-workflow.html#깃-실전-가이드)
+
 결론적으로 깃은 어렵고 혼동스럽다. 자칫 잘 모르고 쓰면 고생을 많이 한다.(삽질) 이상하게 깃을 왜 쓰지? 왜 써야하지? 
 
 - 로컬저장소
